@@ -6,7 +6,7 @@ Every Everfetch session starts from a capture of a real PC. Before it opens, we 
 move the device there: timezone, language, date formats, speech voices and the WebRTC address all follow the exit
 country. Cookies, localStorage and IndexedDB are saved when the session closes and come back on the next run.
 
-Your code drives the browsers over a REST API. Your agent drives them over MCP (HTTP, API key in a header). Page
-control does not use the Chrome DevTools Protocol.
+With access you get the REST API. Planned: an MCP server for AI agents, and Playwright and Puppeteer connections through
+an Everfetch endpoint that speaks the Chrome DevTools Protocol while the browser's own debugging port stays closed.
 
-Access is by request for now: [everfetch.com](https://everfetch.com/) or hello@everfetch.com.
+Access is by request: [everfetch.com](https://everfetch.com/) or hello@everfetch.com.
